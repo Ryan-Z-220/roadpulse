@@ -1,0 +1,9 @@
+{
+  "deviceId": "",
+  "journeyId": "invalid-input-test",
+  "recordedAt": "2026-07-02T06:00:00Z",
+  "latitude": 120,
+  "longitude": 174.7633,
+  "verticalAccelerationMps2": 4.2,
+  "speedKph": -5
+}

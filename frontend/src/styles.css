@@ -1,0 +1,265 @@
+:root {
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  color: #17231d;
+  background: #edf2ee;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 0.75rem;
+  padding: 0.8rem 1.05rem;
+  font-weight: 700;
+  color: #f7fff9;
+  background: #176b45;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+.button-secondary {
+  color: #244033;
+  background: #dce8df;
+}
+
+.app-shell {
+  width: min(1180px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+}
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: flex-end;
+  padding: 2rem;
+  border-radius: 1.25rem;
+  color: #f4fff6;
+  background: linear-gradient(135deg, #123b29, #176b45);
+  box-shadow: 0 18px 50px rgba(18, 59, 41, 0.16);
+}
+
+.hero h1,
+.panel h2 {
+  margin: 0;
+}
+
+.hero h1 {
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  letter-spacing: -0.06em;
+}
+
+.hero-copy {
+  max-width: 42rem;
+  margin: 0.75rem 0 0;
+  color: #d8eee0;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.notice {
+  margin-top: 1rem;
+  padding: 1rem 1.2rem;
+  border: 1px solid #d4b468;
+  border-radius: 0.9rem;
+  color: #5c4515;
+  background: #fff7dc;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.summary-card,
+.panel {
+  border: 1px solid #dbe5dd;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(35, 61, 47, 0.07);
+}
+
+.summary-card {
+  padding: 1.25rem;
+  border-radius: 1rem;
+}
+
+.summary-card span {
+  display: block;
+  color: #607066;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.summary-card strong {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 2rem;
+}
+
+.panel {
+  overflow: hidden;
+  border-radius: 1.1rem;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.3rem 1.5rem;
+  border-bottom: 1px solid #e5ece7;
+}
+
+.filter-control {
+  display: flex;
+  gap: 0.55rem;
+  align-items: center;
+  color: #44554b;
+  font-weight: 650;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 0.95rem 1.1rem;
+  border-bottom: 1px solid #edf1ee;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  color: #59685f;
+  background: #f6f8f6;
+  font-size: 0.76rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+td {
+  font-size: 0.9rem;
+}
+
+.severity {
+  display: inline-flex;
+  min-width: 4.5rem;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.28rem 0.6rem;
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.severity-normal {
+  color: #28543f;
+  background: #dff3e8;
+}
+
+.severity-low {
+  color: #725816;
+  background: #fff0b9;
+}
+
+.severity-medium {
+  color: #87430e;
+  background: #ffe0be;
+}
+
+.severity-high {
+  color: #8a2424;
+  background: #ffd4d4;
+}
+
+.state-message,
+.error-message,
+.empty-state {
+  margin: 0;
+  padding: 2rem 1.5rem;
+}
+
+.error-message {
+  color: #8a2424;
+  background: #fff0f0;
+}
+
+.empty-state h3 {
+  margin-top: 0;
+}
+
+.empty-state p {
+  margin-bottom: 0;
+  color: #637168;
+}
+
+@media (max-width: 800px) {
+  .hero,
+  .panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .summary-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .app-shell {
+    width: min(100% - 1rem, 1180px);
+    padding-top: 0.5rem;
+  }
+
+  .hero {
+    padding: 1.4rem;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+}
